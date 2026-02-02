@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Foundations Demo</title>
+
+  <!--
+    EMBEDDED CSS
+    Styles written inside the <style> tag apply to this document only.
+    Embedded styles override external styles when selectors are equal.
+  -->
+  <style>
+    section {
+      border: 1px dashed #ccc;
+      padding: 16px;
+      margin-bottom: 24px;
+    }
+
+    .embedded {
+      color: #7c2d12;
+      font-weight: bold;
+    }
+  </style>
+
+  <!--
+    EXTERNAL CSS
+    Styles loaded from a separate file.
+    This is the preferred method for most real projects.
+  -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1 id="page-title">CSS Foundations</h1>
+    <p>This demo introduces different types of CSS and common selectors.</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#">Selectors</a></li>
+      <li><a href="#">Cascade</a></li>
+      <li><a href="#">Specificity</a></li>
+    </ul>
+  </nav>
+
+  <section>
+    <h2>External CSS</h2>
+    <p>
+      This paragraph is styled using rules from an external stylesheet.
+    </p>
+    <p class="highlight">
+      This paragraph is targeted with a class selector.
+    </p>
+  </section>
+
+  <section>
+    <h2>Embedded CSS</h2>
+    <p class="embedded">
+      This paragraph is styled using embedded CSS inside the HTML file.
+    </p>
+  </section>
+
+  <section>
+    <h2>Inline CSS</h2>
+    <p style="color: #1d4ed8; font-style: italic;">
+      This paragraph uses inline styles.
+      Inline styles override both embedded and external styles.
+    </p>
+  </section>
+
+  <section>
+    <h2>Selectors in Action</h2>
+    <ul>
+      <li>Element selector</li>
+      <li class="highlight">Class selector</li>
+      <li id="special-item">ID selector</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>CSS selectors control how styles are applied to structure.</p>
+  </footer>
+
+</body>
+</html>

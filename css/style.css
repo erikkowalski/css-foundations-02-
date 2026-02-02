@@ -1,0 +1,74 @@
+/* =========================
+   UNIVERSAL SELECTOR
+   ========================= */
+* {
+  box-sizing: border-box;
+}
+
+/* =========================
+   ELEMENT SELECTOR
+   ========================= */
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  margin: 24px;
+}
+
+/* =========================
+   ELEMENT SELECTOR
+   ========================= */
+p {
+  color: #333;
+}
+
+/* =========================
+   CLASS SELECTOR
+   ========================= */
+.highlight {
+  background-color: #fde68a;
+  padding: 6px 8px;
+}
+
+/* =========================
+   ID SELECTOR
+   ========================= */
+#page-title {
+  color: #1e40af;
+}
+
+/* =========================
+   DESCENDANT SELECTOR
+   ========================= */
+section p {
+  max-width: 60ch;
+}
+
+/* =========================
+   CHILD SELECTOR
+   ========================= */
+nav > ul > li {
+  list-style: none;
+  display: inline-block;
+  margin-right: 12px;
+}
+
+/* =========================
+   ATTRIBUTE SELECTOR
+   ========================= */
+a[href] {
+  text-decoration: underline;
+}
+
+/* =========================
+   PSEUDO-CLASS
+   ========================= */
+a:hover {
+  color: #dc2626;
+}
+
+/* =========================
+   GROUP SELECTOR
+   ========================= */
+h2, h3 {
+  margin-top: 32px;
+}
